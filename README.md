@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="2048" height="768" alt="Retro Developer Desk Collage" src="https://github.com/user-attachments/assets/5ce2884a-4d5c-41ba-ae3a-b836d778d1d7" />
+<img width="2138" height="736" alt="Rust Web3 Code Workshop" src="https://github.com/user-attachments/assets/3a3069e3-6fcc-409c-85ed-032ef2606aa6" />
 
 </div>
 
