@@ -17,7 +17,8 @@ const whoami = () => {
 
   currently  : [
     "crafting products",
-    "exploring data science & ML",
+    "diving into web3 stuff",
+    "data science & ML",
     "learning systems & robotics"
   ],
 
