@@ -35,17 +35,3 @@ const whoami = () => {
   ],
 };
 ```
----
-
-### `> philosophy`
-
-```text
-Selbstüberwindung · Sapere aude
-
-Math is a language. Physics is where that language
-describes reality. Computer science is boolean logic.
-```
-
----
-
-![Footer](https://capsule-render.vercel.app/api?type=waving\&color=100:f7dbb1,50:EC9B48\&height=120\&section=footer)
