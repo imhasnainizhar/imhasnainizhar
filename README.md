@@ -35,53 +35,16 @@ const whoami = () => {
   ],
 };
 ```
-
 ---
 
-### `> tech_stack_highlights`
+### `> philosophy`
 
-#### Languages I Love
+```text
+Selbstüberwindung · Sapere aude
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,python,dart&theme=dark" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-</p>
-
-#### UI UX & Gaming
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,figma&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=unrealengine&theme=dark" />
-  <a href="https://penpot.app">
-  <img src="https://img.shields.io/badge/Penpot-000000?style=for-the-badge&logo=penpot&logoColor=white" alt="Penpot" />
-  </a>
-</p>
-
-#### AI/DS
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-#### Behind Curtains
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=express,fastapi,mongodb,postgres&theme=dark" />
-  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
-</p>
-
-#### DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel,grafana&theme=dark" />
-</p>
+Math is a language. Physics is where that language
+describes reality. Computer science is boolean logic.
+```
 
 ---
 
