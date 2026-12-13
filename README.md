@@ -12,7 +12,7 @@
 const whoami = () => {
   identity   : "Full Stack & AI Engineer",
   location   : "Islamabad, Pakistan 🇵🇰",
-  philosophy : "I love to be an übermensch where I step in",
+  philosophy : "Selbstüberwindung Sapere aude",
   education  : "Self-taught · A-Levels",
 
   currently  : [
@@ -45,7 +45,6 @@ const whoami = () => {
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,python,dart&theme=dark" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <a href="https://github.com/carbon-language/carbon-lang"><img src="https://img.shields.io/badge/Carbon-000000?style=for-the-badge&logo=carbon&logoColor=white" alt="Carbon" /></a>
 </p>
 
 #### UI UX & Gaming
@@ -83,29 +82,6 @@ const whoami = () => {
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel,grafana&theme=dark" />
 </p>
-
----
-
-### `> loves_in_life`
-
-```text
-Loving
-│
-├── 🥰 Life
-├── 🧭 Exploration
-└── 🧠 Philosophy
-```
-
----
-
-### `> philosophy`
-
-```text
-Selbstüberwindung · Sapere aude
-
-Math is a language. Physics is where that language
-describes reality. Computer science is boolean logic.
-```
 
 ---
 
