@@ -11,7 +11,7 @@
 ```ts
 const whoami = () => {
   identity   : "thehasnainizhar",
-  myDoings   : "Lover of Crafting & Engineer",
+  myDoings   : "Crafter & Engineer",
   location   : "Islamabad, Pakistan 🇵🇰",
   philosophy : "Selbstüberwindung Sapere aude",
   education  : "Self-learner · A-Levels",
