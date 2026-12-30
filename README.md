@@ -10,10 +10,11 @@
 
 ```ts
 const whoami = () => {
-  identity   : "Full Stack & AI Engineer",
+  identity   : "thehasnainizhar",
+  myDoings   : "Lover of Crafting & Engineer",
   location   : "Islamabad, Pakistan 🇵🇰",
   philosophy : "Selbstüberwindung Sapere aude",
-  education  : "Self-taught · A-Levels",
+  education  : "Self-learner · A-Levels",
 
   currently  : [
     "crafting products",
